@@ -1,5 +1,11 @@
 {
   "buildCommand": "echo 'Skipping build - using static files'",
   "outputDirectory": ".",
-  "installCommand": "echo 'Skipping install'"
+  "installCommand": "echo 'Skipping install'",
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/calculator.html"
+    }
+  ]
 }

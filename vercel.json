@@ -1,11 +1,14 @@
 {
-  "buildCommand": "echo 'Skipping build - using static files'",
-  "outputDirectory": ".",
-  "installCommand": "echo 'Skipping install'",
-  "routes": [
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "nodeVersion": "18.x",
+  "functions": {},
+  "rewrites": [
     {
-      "src": "/",
-      "dest": "/calculator.html"
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }

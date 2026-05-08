@@ -1,0 +1,22 @@
+{
+  "name": "isa-vs-direct-calculator",
+  "version": "1.0.0",
+  "description": "ISA vs 해외 직투 세금 비교 계산기",
+  "main": "isa_vs_direct.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.4.0"
+  },
+  "keywords": ["tax", "investment", "isa", "stocks"],
+  "author": "",
+  "license": "MIT"
+}
